@@ -1,0 +1,9 @@
+# Attribution and third-party notices
+
+**Benchmark.** Đoàn Nhật Huy and Trần Đình Quang prepared HerbLens-VN. They designed the protocol and prepared the project results.
+
+**Upstream metadata.** Trien Phat Tran, Fareed Ud Din, Ljiljana Brankovic, Cesar Sanin and Susan M. Hester deposited *Viet Medi Species 2026* (2026). Its curated metadata and annotations carry CC BY 4.0. HerbLens selected and reorganized records, assigned roles and support episodes, and joined derived predictions using SHA-256. Cite the deposit and its companion article when using those fields. [Dataset and terms](https://www.scidb.cn/en/detail?dataSetId=d2e66ca3d73540739a39789d9b1cf989) · [Dataset DOI](https://doi.org/10.57760/sciencedb.013q9) · [Article](https://doi.org/10.1145/3774905.3795608) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+**Occurrence and media.** GBIF aggregates records from many providers. Attribution and licensing of a media item depend on the original provider and creator. The available SHA-to-taxon mapping does not identify the license of each image. No original media, thumbnails or screenshots are distributed here. [GBIF multimedia](https://techdocs.gbif.org/en/data-publishing/multimedia-publishing)
+
+**Software.** The research used frozen DINOv2 ViT-S/14 features. Cite Oquab et al. for the encoder. NumPy and PyTorch are external runtime dependencies for the research runner. The three archives contain project Python source and no dependency wheels, model weights, embedding tensors or copied upstream model implementation. The OSR scorer runs using the Python standard library. Retain notices for any separately obtained software. [DINOv2](https://github.com/facebookresearch/dinov2) · [NumPy license](https://numpy.org/doc/stable/license.html) · [PyTorch license](https://github.com/pytorch/pytorch/blob/main/LICENSE)

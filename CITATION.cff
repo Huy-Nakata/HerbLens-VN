@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this version of HerbLens-VN. Please also cite Viet Medi Species 2026."
+type: dataset
+title: "HerbLens-VN: Few-Shot Class-Incremental and Open-Set Recognition of Vietnamese Medicinal Plants"
+version: "1.0.0"
+authors:
+  - family-names: "Đoàn"
+    given-names: "Nhật Huy"
+  - family-names: "Trần"
+    given-names: "Đình Quang"
+keywords:
+  - few-shot class-incremental learning
+  - open-set recognition
+  - medicinal plants
+  - Vietnamese biodiversity
+repository-code: https://github.com/Huy-Nakata/HerbLens-VN

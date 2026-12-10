@@ -16,3 +16,7 @@ At T500 S33, 10-shot, five-episode mean AUOSCR increased from 0.43461 for single
 The public projection replaces one machine-specific path in the historical frozen configuration. The companion and supplement preserve the reported scores, thresholds, source and historical locks. [Reproduction guide](REPRODUCIBILITY.md) · [Release provenance](PROVENANCE.md)
 
 Đoàn Nhật Huy and Trần Đình Quang. Project software is licensed under MIT. Eligible project-authored data and documentation are licensed under CC BY 4.0. The source dataset retains its own attribution. [Component terms](LICENSES.md) · [Credits](THIRD_PARTY_NOTICES.md)
+
+## Cite the benchmark
+
+N. H. Đoàn and Đ. Q. Trần, “HerbLens-VN: Few-Shot Class-Incremental and Open-Set Recognition of Vietnamese Medicinal Plants.” Zenodo, Dec. 09, 2026. doi: 10.5281/ZENODO.25017102. [Version DOI](https://doi.org/10.5281/zenodo.25017102) · [Zenodo record](https://zenodo.org/records/25017102) · [BibTeX](CITATION.bib)
